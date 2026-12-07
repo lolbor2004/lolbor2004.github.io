@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Цветочный магазин «Пионовая»: свежие букеты с доставкой по городу за 90 минут.">
+<title>Пионовая — цветочный магазин</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Piazzolla:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){
+    m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+})(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114626085', 'ym');
+ym(114626085, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114626085" style="position:absolute;left:-9999px;" alt=""></div></noscript>
+<style>
+:root{--ink:#2a1a2d;--paper:#fbf6fa;--blush:#f6dfe9;--peony:#d93a79;--leaf:#2c6a4c;--sun:#f3c64a;--line:rgba(42,26,45,.16);--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Onest',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Piazzolla',Georgia,serif;line-height:1.12;font-weight:700}
+a{color:inherit}
+.wrap{width:min(1100px,92%);margin:0 auto}
+section{padding:88px 0}
+h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:16px}
+.lead{max-width:56ch;color:rgba(42,26,45,.78)}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 16px 'Onest',sans-serif;background:var(--peony);color:#fff;padding:14px 26px;border-radius:999px;text-decoration:none;transition:background .2s}
+.btn:hover{background:#b92a63}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.alt:hover{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+
+header{position:sticky;top:0;z-index:20;background:rgba(251,246,250,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:28px;height:68px}
+.brand{font-family:'Piazzolla',serif;font-weight:700;font-size:26px;text-decoration:none;color:var(--peony);margin-right:auto}
+nav ul{display:flex;gap:24px;list-style:none}
+nav a{text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:var(--peony)}
+.tel{font-weight:600;text-decoration:none;font-size:15px}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span,.burger span::before,.burger span::after{display:block;width:24px;height:2px;background:var(--ink);position:relative;content:'';margin:auto}
+.burger span::before{position:absolute;top:-7px;left:0}
+.burger span::after{position:absolute;top:7px;left:0}
+
+.hero{padding:56px 0 80px;background:var(--blush);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6.4vw,74px);margin-bottom:20px}
+.hero p{max-width:42ch;margin-bottom:28px;font-size:19px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.rosette{width:100%;max-width:480px;justify-self:center;aspect-ratio:1}
+.rosette svg{width:100%;height:100%;overflow:visible}
+.petal{transform-origin:200px 200px;animation:open 1.1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*70ms)}
+@keyframes open{from{transform:rotate(var(--a)) scale(.05);opacity:0}to{transform:rotate(var(--a)) scale(1);opacity:1}}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.card .pic{aspect-ratio:1.15;display:grid;place-items:center}
+.card .pic svg{height:86%}
+.card .body{padding:18px 22px 22px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h3{font-size:22px}
+.card p{font-size:15px;color:rgba(42,26,45,.72);flex:1}
+.price{font-family:'Piazzolla',serif;font-weight:700;font-size:25px;margin:8px 0 12px}
+.card .btn{align-self:flex-start}
+
+.steps{background:var(--ink);color:var(--paper)}
+.steps ol{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:36px;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid var(--sun);padding-top:18px}
+.steps li::before{content:counter(s);font-family:'Piazzolla',serif;font-size:38px;font-weight:700;color:var(--sun);display:block;line-height:1;margin-bottom:10px}
+.steps h3{font-size:22px;margin-bottom:6px}
+.steps p{font-size:15.5px;color:rgba(251,246,250,.75)}
+
+.info .cols{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:36px}
+.info h3{font-size:24px;margin-bottom:12px}
+.info ul{list-style:none;display:grid;gap:10px}
+.info li{padding-left:22px;position:relative}
+.info li::before{content:'';position:absolute;left:0;top:.62em;width:10px;height:10px;border-radius:50%;background:var(--peony)}
+
+.about{background:var(--blush)}
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.about .art{aspect-ratio:1;border-radius:50%;background:var(--paper);display:grid;place-items:center;color:var(--peony);max-width:340px}
+.about .art svg{width:62%}
+.about p+p{margin-top:12px}
+
+.order .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.order dl{margin-top:26px;display:grid;gap:12px}
+.order dt{font-weight:600;font-size:14px;color:rgba(42,26,45,.7)}
+.order dd{font-size:18px}
+form{display:grid;gap:14px}
+form label{font-weight:500;font-size:14px;display:grid;gap:6px}
+form input,form select,form textarea{font:inherit;padding:13px 16px;border-radius:14px;border:2px solid var(--ink);background:#fff;width:100%}
+form button{justify-self:start}
+.ok{display:none;font-weight:600;color:var(--leaf)}
+.ok.show{display:block}
+
+footer.site{background:var(--ink);color:rgba(251,246,250,.8);padding:40px 0 32px}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer.site .brand{color:var(--paper);margin:0}
+footer.site p{font-size:14px;opacity:.75}
+
+@media(max-width:900px){
+.cards{grid-template-columns:repeat(2,1fr)}
+.steps ol{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+section{padding:64px 0}
+.burger{display:block}
+.tel{display:none}
+nav{position:absolute;left:0;right:0;top:68px;background:var(--paper);border-bottom:1px solid var(--line);display:none}
+nav.open{display:block}
+nav ul{flex-direction:column;gap:0;padding:8px 4%}
+nav a{display:block;padding:14px 0}
+.hero .wrap,.order .wrap,.about .wrap,.info .cols{grid-template-columns:1fr}
+.hero .wrap{gap:16px}
+.rosette{max-width:320px}
+.about .art{max-width:220px}
+.cards{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.petal{animation:none;transform:rotate(var(--a))}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="bloom" viewBox="0 0 200 200">
+<g fill="currentColor">
+<ellipse cx="100" cy="46" rx="22" ry="40"/>
+<ellipse cx="100" cy="46" rx="22" ry="40" transform="rotate(60 100 100)"/>
+<ellipse cx="100" cy="46" rx="22" ry="40" transform="rotate(120 100 100)"/>
+<ellipse cx="100" cy="46" rx="22" ry="40" transform="rotate(180 100 100)"/>
+<ellipse cx="100" cy="46" rx="22" ry="40" transform="rotate(240 100 100)"/>
+<ellipse cx="100" cy="46" rx="22" ry="40" transform="rotate(300 100 100)"/>
+</g>
+<circle cx="100" cy="100" r="17" fill="#f3c64a"/>
+</symbol>
+<symbol id="bouquet" viewBox="0 0 200 220">
+<path d="M100 214 L100 110 M100 160 Q60 140 48 96 M100 150 Q140 130 154 90" stroke="#2c6a4c" stroke-width="6" fill="none" stroke-linecap="round"/>
+<use href="#bloom" x="14" y="38" width="64" height="64" style="color:#d93a79"/>
+<use href="#bloom" x="120" y="30" width="62" height="62" style="color:#f08fb4"/>
+<use href="#bloom" x="62" y="2" width="76" height="76" style="color:#e9567f"/>
+</symbol>
+</defs>
+</svg>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#home">Пионовая</a>
+<nav id="menu">
+<ul>
+<li><a href="#catalog">Каталог</a></li>
+<li><a href="#steps">Как заказать</a></li>
+<li><a href="#delivery">Доставка</a></li>
+<li><a href="#about">О магазине</a></li>
+<li><a href="#order">Заказ</a></li>
+</ul>
+</nav>
+<a class="tel" href="tel:+78120000000" data-goal="click_phone">+7 (812) 000-00-00</a>
+<button class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span></button>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="wrap">
+<div>
+<h1>Свежие цветы с доставкой за 90 минут</h1>
+<p>Собираем букеты в день заказа из цветов, которые приехали сегодня утром.</p>
+<div class="row">
+<a class="btn" href="#catalog" data-goal="open_catalog">Выбрать букет</a>
+<a class="btn alt" href="#order" data-goal="open_order">Оформить заказ</a>
+</div>
+</div>
+<div class="rosette" aria-hidden="true">
+<svg viewBox="0 0 400 400">
+<g class="petal" style="--i:0;--a:0deg"><ellipse cx="200" cy="90" rx="46" ry="88" fill="#e9567f"/></g>
+<g class="petal" style="--i:1;--a:60deg"><ellipse cx="200" cy="90" rx="46" ry="88" fill="#d93a79"/></g>
+<g class="petal" style="--i:2;--a:120deg"><ellipse cx="200" cy="90" rx="46" ry="88" fill="#f08fb4"/></g>
+<g class="petal" style="--i:3;--a:180deg"><ellipse cx="200" cy="90" rx="46" ry="88" fill="#e9567f"/></g>
+<g class="petal" style="--i:4;--a:240deg"><ellipse cx="200" cy="90" rx="46" ry="88" fill="#d93a79"/></g>
+<g class="petal" style="--i:5;--a:300deg"><ellipse cx="200" cy="90" rx="46" ry="88" fill="#f08fb4"/></g>
+<circle cx="200" cy="200" r="38" fill="#f3c64a"/>
+<circle cx="200" cy="200" r="16" fill="#2a1a2d"/>
+</svg>
+</div>
+</div>
+</section>
+
+<section id="catalog">
+<div class="wrap">
+<h2>Каталог букетов</h2>
+<p class="lead">Нажмите «Заказать», и выбранный букет сразу появится в форме заказа.</p>
+<div class="cards">
+<div class="card">
+<div class="pic" style="background:#f6dfe9"><svg viewBox="0 0 200 220"><use href="#bouquet"/></svg></div>
+<div class="body"><h3>Утро в саду</h3><p>Пионовидные розы, эвкалипт, садовая гвоздика.</p><div class="price">3 200 ₽</div><button class="btn pick" data-bouquet="Утро в саду">Заказать</button></div>
+</div>
+<div class="card">
+<div class="pic" style="background:#fbeab0"><svg viewBox="0 0 200 220" style="filter:hue-rotate(80deg) saturate(1.3)"><use href="#bouquet"/></svg></div>
+<div class="body"><h3>Солнечный день</h3><p>Ранункулюсы, мимоза, пшеничные колосья.</p><div class="price">2 600 ₽</div><button class="btn pick" data-bouquet="Солнечный день">Заказать</button></div>
+</div>
+<div class="card">
+<div class="pic" style="background:#dcead9"><svg viewBox="0 0 200 220" style="filter:hue-rotate(-40deg)"><use href="#bouquet"/></svg></div>
+<div class="body"><h3>Тихая ботаника</h3><p>Белые тюльпаны, папоротник, веточки фисташки.</p><div class="price">2 900 ₽</div><button class="btn pick" data-bouquet="Тихая ботаника">Заказать</button></div>
+</div>
+<div class="card">
+<div class="pic" style="background:#e5d9f0"><svg viewBox="0 0 200 220" style="filter:hue-rotate(110deg)"><use href="#bouquet"/></svg></div>
+<div class="body"><h3>Вечерний бархат</h3><p>Лизиантус, анемоны, тёмные астильбы.</p><div class="price">4 500 ₽</div><button class="btn pick" data-bouquet="Вечерний бархат">Заказать</button></div>
+</div>
+<div class="card">
+<div class="pic" style="background:#fde3d3"><svg viewBox="0 0 200 220" style="filter:hue-rotate(-150deg) saturate(1.2)"><use href="#bouquet"/></svg></div>
+<div class="body"><h3>Полевая песня</h3><p>Ромашки, васильки, клевер, душистый горошек.</p><div class="price">2 200 ₽</div><button class="btn pick" data-bouquet="Полевая песня">Заказать</button></div>
+</div>
+<div class="card">
+<div class="pic" style="background:#e3e8f6"><svg viewBox="0 0 200 220" style="filter:hue-rotate(150deg)"><use href="#bouquet"/></svg></div>
+<div class="body"><h3>Белая гостиная</h3><p>Гортензия, белые розы, зелень оливы.</p><div class="price">5 400 ₽</div><button class="btn pick" data-bouquet="Белая гостиная">Заказать</button></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="steps" id="steps">
+<div class="wrap">
+<h2>Как сделать заказ</h2>
+<ol>
+<li><h3>Выберите букет</h3><p>Откройте каталог и нажмите «Заказать» у понравившейся композиции.</p></li>
+<li><h3>Оставьте контакты</h3><p>Укажите телефон, адрес и удобное время. Мы перезвоним и уточним детали.</p></li>
+<li><h3>Получите цветы</h3><p>Курьер привезёт букет в упаковке и с памяткой по уходу.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="info" id="delivery">
+<div class="wrap">
+<h2>Доставка и оплата</h2>
+<div class="cols">
+<div>
+<h3>Доставка</h3>
+<ul>
+<li>По городу за 90 минут, 300 ₽</li>
+<li>Бесплатно при заказе от 4 000 ₽</li>
+<li>Самовывоз из магазина в любое время работы</li>
+<li>Фото букета перед отправкой курьера</li>
+</ul>
+</div>
+<div>
+<h3>Оплата</h3>
+<ul>
+<li>Картой на сайте или курьеру</li>
+<li>Переводом по номеру телефона</li>
+<li>Наличными при получении</li>
+<li>Если букет не простоял 5 дней, соберём новый бесплатно</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="wrap">
+<div class="art" aria-hidden="true"><svg viewBox="0 0 200 200"><use href="#bloom"/></svg></div>
+<div>
+<h2>О магазине</h2>
+<p>«Пионовая» — небольшой цветочный магазин. Мы сами выбираем цветы у поставщиков, сами собираем букеты и не держим товар на складе дольше двух дней.</p>
+<p>Если нужного букета нет в каталоге, расскажите о поводе в комментарии к заказу, и флорист предложит свой вариант.</p>
+</div>
+</div>
+</section>
+
+<section class="order" id="order">
+<div class="wrap">
+<div>
+<h2>Оформить заказ</h2>
+<p class="lead">Заполните форму, и мы свяжемся с вами в течение 15 минут в рабочее время.</p>
+<dl>
+<div><dt>Адрес</dt><dd>ул. Цветочная, 12</dd></div>
+<div><dt>Телефон</dt><dd><a href="tel:+78120000000" data-goal="click_phone">+7 (812) 000-00-00</a></dd></div>
+<div><dt>Часы работы</dt><dd>Ежедневно с 8:00 до 21:00</dd></div>
+</dl>
+</div>
+<form id="orderForm">
+<label>Букет
+<select name="bouquet" id="bouquet" required>
+<option value="">Выберите букет</option>
+<option>Утро в саду</option>
+<option>Солнечный день</option>
+<option>Тихая ботаника</option>
+<option>Вечерний бархат</option>
+<option>Полевая песня</option>
+<option>Белая гостиная</option>
+</select>
+</label>
+<label>Ваше имя<input type="text" name="name" required></label>
+<label>Телефон<input type="tel" name="phone" placeholder="+7" required></label>
+<label>Комментарий<textarea name="comment" rows="3" placeholder="Адрес, время, пожелания к букету"></textarea></label>
+<button class="btn" type="submit">Отправить заказ</button>
+<p class="ok" id="ok">Заказ принят. Мы скоро перезвоним вам.</p>
+</form>
+</div>
+</section>
+</main>
+
+<footer class="site">
+<div class="wrap">
+<a class="brand" href="#home">Пионовая</a>
+<p>© 2026 Цветочный магазин «Пионовая». Учебный проект.</p>
+</div>
+</footer>
+
+<script>
+(function(){
+var ID=114626085;
+function goal(name){try{ym(ID,'reachGoal',name)}catch(e){}}
+var burger=document.querySelector('.burger'),menu=document.getElementById('menu');
+burger.addEventListener('click',function(){
+var open=menu.classList.toggle('open');
+burger.setAttribute('aria-expanded',open);
+});
+menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('open');burger.setAttribute('aria-expanded','false')}});
+document.querySelectorAll('[data-goal]').forEach(function(el){
+el.addEventListener('click',function(){goal(el.getAttribute('data-goal'))});
+});
+var select=document.getElementById('bouquet');
+document.querySelectorAll('.pick').forEach(function(b){
+b.addEventListener('click',function(){
+select.value=b.getAttribute('data-bouquet');
+goal('choose_bouquet');
+document.getElementById('order').scrollIntoView();
+});
+});
+var form=document.getElementById('orderForm'),ok=document.getElementById('ok');
+form.addEventListener('submit',function(e){
+e.preventDefault();
+goal('send_order');
+form.reset();
+ok.classList.add('show');
+});
+})();
+</script>
+</body>
+</html>
