@@ -1,0 +1,186 @@
+@media (max-width: 980px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .reviews-track {
+    grid-auto-columns: calc(50% - 10px);
+  }
+
+  .steps ol,
+  .quiz-box,
+  .modal-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  section {
+    padding: 62px 0;
+  }
+
+  .bar {
+    gap: 10px;
+  }
+
+  .brand {
+    font-size: 22px;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .cart-btn {
+    padding: 7px 11px;
+    font-size: 13px;
+    gap: 6px;
+  }
+
+  .quiz-box {
+    padding: 16px;
+  }
+
+  .quiz-result {
+    grid-template-columns: 72px 1fr;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .quiz-result img {
+    width: 72px;
+    height: 64px;
+  }
+
+  .burger {
+    display: block;
+    width: 36px;
+    height: 36px;
+  }
+
+  .tel {
+    display: none;
+  }
+
+  nav {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 70px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    display: none;
+    box-shadow: var(--shadow-md);
+  }
+
+  nav.open {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 0;
+    padding: 10px 4% 16px;
+  }
+
+  nav a {
+    display: block;
+    padding: 12px 0;
+  }
+
+  nav a.is-active::after {
+    display: none;
+  }
+
+  .nav-mobile-phone {
+    display: block;
+    margin-top: 6px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    font-weight: 700;
+    color: var(--peony);
+  }
+
+  .hero .wrap,
+  .order .wrap,
+  .about .wrap,
+  .info .cols,
+  .bouquet-pick-row {
+    grid-template-columns: 1fr;
+  }
+
+  .hero .wrap {
+    gap: 24px;
+  }
+
+  .hero-visual {
+    max-width: 340px;
+    border-radius: 26px;
+  }
+
+  .about-photo {
+    max-width: 280px;
+    margin: 0 auto;
+    border-radius: 24px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .toolbar-right,
+  .search-input,
+  .sort-select {
+    width: 100%;
+  }
+
+  .pic-zoom-hint {
+    opacity: 1;
+    transform: none;
+  }
+
+  .reviews-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .reviews-track {
+    grid-auto-columns: 86%;
+  }
+
+  .delivery-toggle {
+    grid-template-columns: 1fr;
+  }
+
+  form#orderForm {
+    padding: 20px;
+  }
+
+  .toast {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .petal {
+    animation: none;
+    transform: rotate(var(--a));
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

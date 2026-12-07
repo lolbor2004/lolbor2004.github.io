@@ -1,0 +1,47 @@
+:root {
+  --ink: #2a1a2d;
+  --ink-soft: rgba(42, 26, 45, 0.72);
+  --paper: #fbf6fa;
+  --surface: #ffffff;
+  --header-bg: rgba(251, 246, 250, 0.88);
+  --hero-grad: radial-gradient(circle at 80% 35%, #fff3f8 0%, #f6dfe9 65%);
+  --blush: #f6dfe9;
+  --blush-soft: #fcf1f6;
+  --peony: #d93a79;
+  --peony-hover: #b92a63;
+  --leaf: #2c6a4c;
+  --leaf-soft: #e7f3ec;
+  --leaf-ink: #18442f;
+  --sun: #f3c64a;
+  --dark-band: #2a1a2d;
+  --dark-band-ink: #fbf6fa;
+  --line: rgba(42, 26, 45, 0.14);
+  --shadow-sm: 0 6px 20px rgba(42, 26, 45, 0.06);
+  --shadow-md: 0 18px 42px rgba(42, 26, 45, 0.12);
+  --radius: 22px;
+  --radius-sm: 14px;
+  --font-sans: 'Onest', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Piazzolla', Georgia, serif;
+}
+
+[data-theme="dark"] {
+  --ink: #f6ecf3;
+  --ink-soft: rgba(246, 236, 243, 0.72);
+  --paper: #140e18;
+  --surface: #1f1625;
+  --header-bg: rgba(20, 14, 24, 0.86);
+  --hero-grad: radial-gradient(circle at 80% 35%, #341a2f 0%, #1a1120 68%);
+  --blush: #2a1829;
+  --blush-soft: #221625;
+  --peony: #f05390;
+  --peony-hover: #ff6aa4;
+  --leaf: #52c48c;
+  --leaf-soft: rgba(82, 196, 140, 0.14);
+  --leaf-ink: #9be8c2;
+  --sun: #f5cd59;
+  --dark-band: #0d0810;
+  --dark-band-ink: #f6ecf3;
+  --line: rgba(246, 236, 243, 0.14);
+  --shadow-sm: 0 8px 24px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 22px 48px rgba(0, 0, 0, 0.45);
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Пионовая — доставка свежих букетов за 90 минут",
+  "short_name": "Пионовая",
+  "description": "Цветочная мастерская «Пионовая»: авторские букеты с доставкой за 90 минут, фото перед отправкой и гарантией свежести 5 дней.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf6fa",
+  "theme_color": "#d93a79",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
