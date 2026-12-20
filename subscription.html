@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Цветочная подписка от мастерской «Пионовая»: свежие авторские букеты каждую неделю со скидкой до 20% и бесплатной доставкой.">
+  <meta name="theme-color" content="#d93a79">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Цветочная подписка — Пионовая">
+  <meta property="og:description" content="Свежие сезонные букеты каждую неделю со скидкой до 20%, бесплатной доставкой и вазой в подарок.">
+  <meta property="og:image" content="assets/img/hero-peony.webp">
+  <title>Цветочная подписка — Пионовая</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Piazzolla:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('pionovaya_theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles/main.css">
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    window.dataLayer = window.dataLayer || [];
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114933119', 'ym');
+
+    ym(114933119, 'init', {
+      ssr: true,
+      webvisor: true,
+      clickmap: true,
+      ecommerce: 'dataLayer',
+      referrer: document.referrer,
+      url: location.href,
+      accurateTrackBounce: true,
+      trackLinks: true
+    });
+  </script>
+  <!-- /Yandex.Metrika counter -->
+  <script src="scripts/analytics.js" defer></script>
+  <script src="scripts/ui.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <noscript>
+    <div>
+      <img src="https://mc.yandex.ru/watch/114933119" style="position:absolute; left:-9999px;" alt="">
+    </div>
+  </noscript>
+
+  <header>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/icons/favicon.svg?v=2" width="28" height="28" alt="">Пионовая</a>
+      <nav id="menu" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html#catalog">Каталог</a></li>
+          <li><a href="subscription.html" aria-current="page">Подписка</a></li>
+          <li><a href="delivery.html">Доставка</a></li>
+          <li><a href="index.html#reviews">Отзывы</a></li>
+          <li><a href="index.html#faq">Вопросы</a></li>
+          <li><a href="index.html#order">Заказ</a></li>
+          <li class="nav-mobile-phone"><a href="tel:+78120000000" data-goal="click_phone">+7 (812) 000-00-00</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="tel" href="tel:+78120000000" data-goal="click_phone">+7 (812) 000-00-00</a>
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">☾</button>
+        <a class="btn btn-sm" href="#sub-form" data-goal="sub_header_cta">Оформить</a>
+        <button type="button" class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow">Выгода до 20% · Бесплатная доставка</span>
+          <h1>Свежие цветы дома каждую неделю</h1>
+          <p>Оформите цветочную подписку: флорист будет собирать новый сезонный букет и привозить его в удобный день. Ваза в подарок к первой доставке.</p>
+          <div class="row">
+            <a class="btn" href="#plans" data-goal="sub_choose_plan">Выбрать тариф</a>
+            <a class="btn alt" href="index.html#catalog" data-goal="sub_to_catalog">Разовый букет</a>
+          </div>
+          <ul class="hero-badges">
+            <li>Отмена или пауза в любой момент</li>
+            <li>Новый состав в каждой доставке</li>
+            <li>Бесплатная доставка по городу</li>
+          </ul>
+        </div>
+        <figure class="hero-visual">
+          <img src="assets/img/hero-peony.webp" alt="Сезонный букет по подписке «Пионовая»" width="900" height="900" fetchpriority="high" decoding="async">
+          <figcaption class="hero-caption">4 свежих букета в месяц · Без повторов</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="info reveal" id="plans">
+      <div class="wrap">
+        <h2>Тарифы подписки</h2>
+        <p class="lead">Выберите размер композиций. Оплата списывается раз в месяц или за каждую доставку.</p>
+        <div class="cols">
+          <div class="info-card">
+            <h3>Уютный (Размер S)</h3>
+            <p><strong>8 900 ₽ / месяц</strong> (4 доставки)</p>
+            <ul>
+              <li>Небольшие сезонные букеты для рабочего стола или кухни</li>
+              <li>Бесплатная доставка в выбранный слот</li>
+              <li>Подкормка для воды в комплекте</li>
+            </ul>
+            <a class="btn btn-full" href="#sub-form" data-plan="Уютный (S) — 8 900 ₽" data-goal="select_plan_s">Выбрать S</a>
+          </div>
+
+          <div class="info-card">
+            <h3>Классический (Размер M)</h3>
+            <p><strong>13 500 ₽ / месяц</strong> (4 доставки)</p>
+            <ul>
+              <li>Пышные авторские букеты для гостиной или офиса</li>
+              <li>Стеклянная ваза в подарок к первой доставке</li>
+              <li>Приоритетный выбор времени курьера</li>
+            </ul>
+            <a class="btn btn-full" href="#sub-form" data-plan="Классический (M) — 13 500 ₽" data-goal="select_plan_m">Выбрать M</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="order reveal" id="sub-form">
+      <div class="wrap">
+        <div>
+          <h2>Подключить подписку</h2>
+          <p class="lead">Оставьте заявку — уточним любимые оттенки, аллергии на запахи и удобный день недели для доставки.</p>
+          <dl>
+            <div><dt>Адрес мастерской</dt><dd>ул. Цветочная, 12</dd></div>
+            <div><dt>Телефон</dt><dd><a href="tel:+78120000000" data-goal="click_phone">+7 (812) 000-00-00</a></dd></div>
+            <div><dt>Часы работы</dt><dd>Ежедневно с 8:00 до 21:00</dd></div>
+          </dl>
+        </div>
+
+        <form id="subscriptionForm" novalidate>
+          <label>Тариф
+            <select name="plan" id="planSelect">
+              <option value="Уютный (S) — 8 900 ₽">Уютный (S) — 8 900 ₽ / мес</option>
+              <option value="Классический (M) — 13 500 ₽" selected>Классический (M) — 13 500 ₽ / мес</option>
+              <option value="Премиум (L) — 19 900 ₽">Премиум (L) — 19 900 ₽ / мес</option>
+            </select>
+          </label>
+          <label>Частота доставки
+            <select name="frequency">
+              <option value="Раз в неделю">Раз в неделю (4 букета/мес)</option>
+              <option value="Раз в 2 недели">Раз в 2 недели (2 букета/мес)</option>
+            </select>
+          </label>
+          <label>Ваше имя
+            <input type="text" name="name" id="subName" placeholder="Анна" required>
+          </label>
+          <label>Телефон
+            <input type="tel" name="phone" id="subPhone" placeholder="+7 (999) 000-00-00" required>
+          </label>
+          <label>Пожелания по цветам
+            <textarea name="comment" rows="3" placeholder="Например: без лилий, люблю пастельные оттенки"></textarea>
+          </label>
+          <div class="form-error" id="subError" hidden role="alert"></div>
+          <button class="btn btn-full" type="submit" data-goal="submit_subscription_click">Оформить подписку</button>
+          <div class="order-success" id="subSuccess" hidden role="status">
+            <strong>Заявка на подписку принята!</strong>
+            <span>Перезвоним в течение 15 минут, чтобы согласовать первую доставку.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/icons/favicon.svg?v=2" width="28" height="28" alt="">Пионовая</a>
+      <p>© 2026 Цветочный магазин «Пионовая». Свежие авторские букеты с доставкой за 90 минут.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('[data-plan]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var select = document.getElementById('planSelect');
+          if (select) select.value = btn.getAttribute('data-plan');
+        });
+      });
+
+      var form = document.getElementById('subscriptionForm');
+      if (!form) return;
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var name = document.getElementById('subName').value.trim();
+        var phone = document.getElementById('subPhone').value.trim();
+        var err = document.getElementById('subError');
+        var success = document.getElementById('subSuccess');
+
+        if (!name || phone.length < 7) {
+          err.textContent = 'Пожалуйста, укажите имя и корректный номер телефона.';
+          err.hidden = false;
+          success.hidden = true;
+          return;
+        }
+
+        err.hidden = true;
+        success.hidden = false;
+
+        // JS-цель именно при успешном оформлении (появлении плашки об успехе)
+        if (window.Pionovaya && window.Pionovaya.analytics) {
+          window.Pionovaya.analytics.reachGoal('subscription_success', {
+            plan: document.getElementById('planSelect').value
+          });
+        } else if (typeof ym === 'function') {
+          ym(114933119, 'reachGoal', 'subscription_success');
+        }
+        form.reset();
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Условия доставки цветов за 90 минут, самовывоз, способы оплаты и гарантия свежести 5 дней в магазине «Пионовая».">
+  <meta name="theme-color" content="#d93a79">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Доставка и оплата — Пионовая">
+  <meta property="og:description" content="Доставка букетов за 90 минут, бесплатная доставка от 4 000 ₽, самовывоз и гарантия свежести 5 дней.">
+  <meta property="og:image" content="assets/img/hero-peony.webp">
+  <title>Доставка и оплата — Пионовая</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Piazzolla:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('pionovaya_theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles/main.css">
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    window.dataLayer = window.dataLayer || [];
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114933119', 'ym');
+
+    ym(114933119, 'init', {
+      ssr: true,
+      webvisor: true,
+      clickmap: true,
+      ecommerce: 'dataLayer',
+      referrer: document.referrer,
+      url: location.href,
+      accurateTrackBounce: true,
+      trackLinks: true
+    });
+  </script>
+  <!-- /Yandex.Metrika counter -->
+  <script src="scripts/analytics.js" defer></script>
+  <script src="scripts/ui.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+</head>
+<body>
+  <noscript>
+    <div>
+      <img src="https://mc.yandex.ru/watch/114933119" style="position:absolute; left:-9999px;" alt="">
+    </div>
+  </noscript>
+
+  <header>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/icons/favicon.svg?v=2" width="28" height="28" alt="">Пионовая</a>
+      <nav id="menu" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html#catalog">Каталог</a></li>
+          <li><a href="subscription.html">Подписка</a></li>
+          <li><a href="delivery.html" aria-current="page">Доставка</a></li>
+          <li><a href="index.html#reviews">Отзывы</a></li>
+          <li><a href="index.html#faq">Вопросы</a></li>
+          <li><a href="index.html#order">Заказ</a></li>
+          <li class="nav-mobile-phone"><a href="tel:+78120000000" data-goal="click_phone">+7 (812) 000-00-00</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="tel" href="tel:+78120000000" data-goal="click_phone">+7 (812) 000-00-00</a>
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">☾</button>
+        <a class="btn btn-sm" href="index.html#catalog" data-goal="delivery_to_catalog">В каталог</a>
+        <button type="button" class="burger" aria-label="Открыть меню" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="info">
+      <div class="wrap">
+        <span class="eyebrow">Ежедневно с 8:00 до 21:00</span>
+        <h1>Доставка, оплата и гарантия свежести</h1>
+        <p class="lead">Привозим букеты в аквакапсулах и защитной упаковке, чтобы цветы не пострадали от ветра или перепада температур.</p>
+
+        <div class="cols">
+          <div class="info-card">
+            <h3>Зоны и стоимость</h3>
+            <ul>
+              <li>В пределах города (90 минут) — 300 ₽</li>
+              <li>Заказы от 4 000 ₽ или по промокоду FREE — 0 ₽</li>
+              <li>Пригород (до 15 км) — 600 ₽, от 2 часов</li>
+              <li>Самовывоз (ул. Цветочная, 12) — 0 ₽</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h3>Способы оплаты</h3>
+            <ul>
+              <li>Банковской картой онлайн на сайте</li>
+              <li>Переводом по СБП по QR-коду или номеру</li>
+              <li>Картой или наличными курьеру при получении</li>
+              <li>По счёту для юридических лиц</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps reveal">
+      <div class="wrap">
+        <h2>Как работает гарантия 5 дней</h2>
+        <ol>
+          <li>
+            <h3>Подрежьте стебли</h3>
+            <p>Сделайте косой срез на 1–2 см острым ножом перед тем, как поставить букет в прохладную воду.</p>
+          </li>
+          <li>
+            <h3>Добавьте подкормку</h3>
+            <p>Высыпьте пакетик кризала из комплекта в чистую вазу и меняйте воду каждые 2 дня.</p>
+          </li>
+          <li>
+            <h3>Замена без лишних вопросов</h3>
+            <p>Если цветы завянут раньше 5 дней, пришлите фото в мессенджер — мы бесплатно привезём новый букет.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="reveal">
+      <div class="wrap">
+        <h2>Частые вопросы о доставке</h2>
+        <div class="faq-list">
+          <details open>
+            <summary>Что будет, если получателя не окажется дома?</summary>
+            <p>Курьер подождёт 15 минут. Если связаться не удастся, мы согласуем с вами передачу соседям, консьержу или повторную доставку в другое время.</p>
+          </details>
+          <details>
+            <summary>Можно ли заказать доставку к точному времени?</summary>
+            <p>Да, укажите нужный интервал в комментарии к заказу. Доставка с точностью до ±15 минут стоит дополнительно 200 ₽.</p>
+          </details>
+        </div>
+
+        <div class="row" style="margin-top: 2rem;">
+          <a class="btn" href="index.html#catalog" data-goal="delivery_bottom_catalog">Выбрать букет</a>
+          <a class="btn alt" href="subscription.html" data-goal="delivery_to_sub">Посмотреть подписку</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/icons/favicon.svg?v=2" width="28" height="28" alt="">Пионовая</a>
+      <p>© 2026 Цветочный магазин «Пионовая». Свежие авторские букеты с доставкой за 90 минут.</p>
+    </div>
+  </footer>
+</body>
+</html>
