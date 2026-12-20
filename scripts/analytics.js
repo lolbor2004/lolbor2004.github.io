@@ -1,7 +1,7 @@
 (function (global) {
   'use strict';
 
-  var METRIKA_ID = 114933119;
+  var METRIKA_ID = 115229946;
   global.dataLayer = global.dataLayer || [];
 
   function reachGoal(name, params) {
